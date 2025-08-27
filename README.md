@@ -7,3 +7,5 @@ Silakan gunakan format berikut:<br>
 
 Berikut adalah daftar Volunter yang diterima:
 * Oon Arfiandwi, [oo.or.id](https://oo.or.id).
+* Ricky Nugraha, [Linkedln] (https://www.linkedin.com/in/ricky-nugraha-91929b284/).
+  
